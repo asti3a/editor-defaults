@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "defaults": {
+    "charset": "utf-8",
+    "end_of_line": "lf",
+    "insert_final_newline": true,
+    "indent_style": "space",
+    "indent_size": 2,
+    "trim_trailing_whitespace": true
+  },
+  "overrides": [
+    {
+      "name": "Python",
+      "pattern": "*.py",
+      "settings": {
+        "indent_size": 4,
+        "max_line_length": 88
+      }
+    },
+    {
+      "name": "JavaScript and TypeScript",
+      "pattern": "*.{js,jsx,ts,tsx}",
+      "settings": {
+        "indent_size": 2,
+        "max_line_length": 100
+      }
+    },
+    {
+      "name": "Go",
+      "pattern": "*.go",
+      "settings": {
+        "indent_style": "tab",
+        "tab_width": 4
+      }
+    },
+    {
+      "name": "Rust",
+      "pattern": "*.rs",
+      "settings": {
+        "indent_size": 4
+      }
+    },
+    {
+      "name": "Markdown",
+      "pattern": "*.md",
+      "settings": {
+        "trim_trailing_whitespace": false
+      }
+    }
+  ]
+}
